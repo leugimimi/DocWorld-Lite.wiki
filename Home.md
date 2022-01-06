@@ -12,7 +12,7 @@ Docworld Lite keeps the following features, with you being able to enable or dis
 - New biome foraged food types in caravans.
 - Beds require cloth (nullified by specialized bed mods).
 - More buildings can be minified, hand selected choices from Vanilla and Mods.
-- Glass lights actually requiring glass. Must use Glass+Lights
+- Glass lights actually requiring glass. Must use [Glass+Lights](https://steamcommunity.com/sharedfiles/filedetails/?id=826153738)
 
 Use mod settings to disable content and features!!
 Use D9 Framework.
