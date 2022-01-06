@@ -9,7 +9,7 @@ My version doesn't have the following features:
 - Custom Architec Icons.
 - New mod textures.
 - Original Content like the underground conduit or rock furniture that the original had.
-- Props usable as storage from the mod [Vanilla Furniture Expanded - Props and Decor][https://steamcommunity.com/sharedfiles/filedetails/?id=2102143149) with [LWM's Deep Storage][https://steamcommunity.com/sharedfiles/filedetails/?id=1617282896). Use [Functional Vanilla Expanded Props (Continued)][https://steamcommunity.com/sharedfiles/filedetails/?id=2574097280) instead.
+- Props usable as storage from the mod [Vanilla Furniture Expanded - Props and Decor](https://steamcommunity.com/sharedfiles/filedetails/?id=2102143149) with [LWM's Deep Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=1617282896). Use [Functional Vanilla Expanded Props (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2574097280) instead.
 
 Docworld Lite keeps the following features:
 - New biome foraged food types in caravans.
