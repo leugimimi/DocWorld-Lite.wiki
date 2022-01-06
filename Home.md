@@ -19,4 +19,7 @@ Docworld Lite keeps the following features:
 - Glass lights actually requiring glass. Must use [Glass+Lights](https://steamcommunity.com/sharedfiles/filedetails/?id=826153738)
 - More linkable furniture support for various linkables where sensible.
 - More items can be stuffed.
+- Multi Mod Support that improves the compatibility and integration.
+- Changes to research prerequisites of some mods
+- Some misc changes that defy categorization.
 
