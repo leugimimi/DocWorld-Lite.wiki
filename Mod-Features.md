@@ -59,15 +59,14 @@ I do not document every detail here, but you can get a good idea of which mods i
 `This file will contain all patches that replace/change glass requirements for Vanilla and Mods using Glass+Lights as the base glass mod.`
 
     Vanilla
-        {Lamps require glass, Minor grammar correction}
+        {Lamps and Sun Lamp require glass}
     Ceiling Lights
         {Ceiling light and Grow light require glass}
     Dubs Bad Hygiene
         {Ceiling Fans require glass}
     Dubs Skylights
         {Skylights require glass. Also removes "Dubs Skylights" glass resource.}
-    Glitter Tech
-    Glitter Tech (No Surgery)
+    Glitter Tech, Glitter Tech (No Surgery)
         {Floodlight requires glass}
     Industrial Age - Objects and Furniture
         {Lamps require glass}
@@ -91,8 +90,9 @@ I do not document every detail here, but you can get a good idea of which mods i
         {Lamps require glass, Vanilla outdoor lamps have equal lighting and resource requirements}
     Wall Light
         {Lamps require glass}
-    UN-Colony
+    UN-Colony (Continued), UN-Colony [1.2]
         {Remove and replace all UN-Colony glass}
+
 
 ### Linkables:
 `This file will contain all linkable patches that allow furniture from various mods to utilize modded linkables, based on Vanilla counterparts.`
