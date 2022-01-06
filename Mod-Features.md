@@ -28,34 +28,24 @@ I do not document every detail here, but you can get a good idea of which mods i
 ### Cloth_Beds:
 `This file will contain all patches that add cloth to bed construction recipes, with conditionals if certain mods are installed.`
 
-    Vanilla
-    Gloomy Furniture
-    Rim Job World
-    RIMkea
-    Vanilla Furniture Expanded
-    Vanilla Furniture Expanded - Spacer Module
+    Beds patched are from
+		{Vanilla, Gloomy Furniture, RIMkea, Vanilla Furniture Expanded, Vanilla Furniture Expanded - Spacer Module.}
+	Mods that nulify the changes are 
+		{Beds Need Bedding, Modern Bed, [T] MoreBedsCloth and [JPT] Soft Warm Beds.}
 
 ### Enhanced_Miniaturisation:
 `This file will contain all patches that replace/change the ability to miniaturize objects for Vanilla and Mods.`
 
     Vanilla
-        {Torch_Lamp, CommsConsole, GroundPenetratingScanner, LongRangeMineralScanner, MoisturePump, MultiAnalyzer, OrbitalTradeBeacon, PodLauncher, Sarcophagus, ChemfuelPoweredGenerator, PowerSwitch, SolarGenerator, WindTurbine, WoodFiredGenerator, BiofuelRefinery, FabricationBench, HiTechResearchBench, ElectricCrematorium, Hopper, HydroponicsBasin, Cooler, PassiveCooler, Vent}
+        {Torch_Lamp, CommsConsole, GroundPenetratingScanner, LongRangeMineralScanner, MoisturePump, MultiAnalyzer, PodLauncher, Sarcophagus, ChemfuelPoweredGenerator, PowerSwitch, SolarGenerator, WindTurbine, WoodFiredGenerator, ElectricCrematorium, Hopper, HydroponicsBasin, Cooler, PassiveCooler, Vent}
     Apothecary (Continued)
         {AYCharcoalFiredGenerator}
     Dubs Bad Hygiene
         {WindPump}
     Genetic Rim
         {GR_CryostabilizedEngine}
-    High Tech Laboratory Facilities (Continued)
-        {LabStation, LabTerminal}
-    Medical Training
-        {IF_MeditrainTable}
-    Repair Workbench
-        {ElectricTableRepair}
     RimPlas
         {RPGrapheneSolarGenerator, RPGrapheneWindTurbine}
-    Simple Chains: Lumber
-        {Owl_CarpentersTrestle, Owl_WoodDryingRack}
     Smokeleaf Industry Reborn
         {HempSolarGenerator, HempolineGenerator}
     Vanilla Factions Expanded - Settlers
