@@ -12,11 +12,11 @@ I do not document every detail here, but you can get a good idea of which mods i
 ***
 
 ### Biome_Foraging:
-`This file will contain all patches that alter biome foraging. All but Lord of the Rims - Elves require [Vanilla Plants Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308522).`
+`This file will contain all patches that alter biome foraging. All require Vanilla Plants Expanded, with the exception of Lord of the Rims - Elves.`
 
-    Vanilla Biomes + [Vanilla Plants Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308522)
+    Vanilla Biomes
         {VCE_Bearberry(BorealForest/ColdBog), VCE_RawCherry(Tundra), VCE_RawBanana(TropicalRainforest/TropicalSwamp), VCE_RawPricklyPear(AridShrubland)}
-    [Lord of the Rims - Elves](https://steamcommunity.com/sharedfiles/filedetails/?id=1400234784)
+    Lord of the Rims - Elves
         {LotRE_PlantLembas(LotRE_MallornForest)}
     More Vanilla Biomes
         {VCE_RawCherry(ZBiome_AlpineMeadow), VCE_RawPlum(ZBiome_CloudForest), VCE_RawPricklyPear(ZBiome_DesertOasis), VCE_RawApple(ZBiome_Grasslands), VCE_RawPeach(ZBiome_Marsh)}
