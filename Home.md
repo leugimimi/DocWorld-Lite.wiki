@@ -1,8 +1,8 @@
-Welcome to the DocWorld-Lite wiki!
+Welcome to the DocWorld-Lite wiki! DocWorld-Lite is the a fork of the original [Docworld](https://github.com/DrZhivago1/DocWorld) that focuses on the Multi Mod Support part.
 
 **Use mod settings to disable content and features!!**
 
-DocWorld-Lite is the a fork of the original [Docworl](https://github.com/DrZhivago1/DocWorld) that focuses on the Multi Mod Support part. For the original features breakdown go to [Original Docworl Wiki](https://github.com/DrZhivago1/DocWorld/wiki). 
+For the original features breakdown go to [Original Docworl Wiki](https://github.com/DrZhivago1/DocWorld/wiki). 
 My version doesn't have the following features:
 - Tab Sorting. Use [Tab-sorting](https://steamcommunity.com/sharedfiles/filedetails/?id=2138635288) instead for complete control over your Tabs, with mod settings and compatibility with every mod. If you use [Dubs Mint Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=1446523594) you won't even care about the amount of tabs you have due to the changes brought bu it's UI, but you can also use both together.
 - Dropdown Designator changes condensing similar mods. 
