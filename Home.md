@@ -23,3 +23,5 @@ Docworld Lite keeps the following features:
 - Changes to research prerequisites of some mods
 - Some misc changes that defy categorization.
 
+A important observation is that the philosophy for the patches is a bit different. I avoid removing or replacing defs from other mods that are similar, keeping only some few patches that seek to improve compatibility by combining resources.
+
