@@ -1,6 +1,11 @@
 Welcome to the DocWorld-Lite wiki!
 
-DocWorld is one of the most ambitious efforts to reorganize RimWorld and RimWorld mods into a cleaner, better functioning, and intuitive system. This mod patches hundreds of other mods. SCRUB your Rim and you will not regret it.
+DocWorld-Lite is the a fork of the original [url= https://github.com/DrZhivago1/DocWorld] Docworld [/url] that focuses on the Multi Mod Support part. For the original features go to [url= https://github.com/DrZhivago1/DocWorld/wiki] Docworld Wiki [/url]. This mod doesn't have the following:
+- Tab Sorting. Use [url= https://steamcommunity.com/sharedfiles/filedetails/?id=2138635288] Tab-sorting [/url] instead, or use [url= https://steamcommunity.com/sharedfiles/filedetails/?id=1446523594] Dubs Mint Menus [/url] and you won't care about the amount of tabs you have. Or use both!
+- Dropdown Designator changes condensing similar mods. 
+- Custom Architec Icons.
+- New mod textures.
+- Original Content like the underground conduit or rock furniture that the original had.
 
 Use mod settings to disable content and features!!
 Use D9 Framework.
