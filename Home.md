@@ -10,11 +10,13 @@ My version doesn't have the following features:
 - New mod textures.
 - Original Content like the underground conduit or rock furniture that the original had.
 - Props usable as storage from the mod [Vanilla Furniture Expanded - Props and Decor](https://steamcommunity.com/sharedfiles/filedetails/?id=2102143149) with [LWM's Deep Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=1617282896). Use [Functional Vanilla Expanded Props (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2574097280) instead.
+- Changes to energy consumption of vanilla lamps and sun lamps. [[O21] Tweaks Galore](https://steamcommunity.com/sharedfiles/filedetails/?id=2695164414) has mod settings to modify the energy consumption of both and [Turn It On and Off - RePowered](https://steamcommunity.com/sharedfiles/filedetails/?id=2228219259) has a better way of managing energy consumption.
 
 Docworld Lite keeps the following features:
 - New biome foraged food types in caravans.
 - Beds require cloth (nullified by specialized bed mods).
 - More buildings can be minified, hand selected choices from Vanilla and Mods.
 - Glass lights actually requiring glass. Must use [Glass+Lights](https://steamcommunity.com/sharedfiles/filedetails/?id=826153738)
-- 
+- More linkable furniture support for various linkables where sensible.
+- More items can be stuffed.
 
