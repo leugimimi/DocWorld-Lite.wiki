@@ -3,7 +3,7 @@ Welcome to the DocWorld-Lite wiki! DocWorld-Lite is the a fork of the original [
 **Use mod settings to disable content and features!!**
 
 For the original features breakdown go to [Original Docworl Wiki](https://github.com/DrZhivago1/DocWorld/wiki). 
-My version doesn't have the following features:
+My version **DOESN'T HAVE** the following features:
 - Tab Sorting. Use [Tab-sorting](https://steamcommunity.com/sharedfiles/filedetails/?id=2138635288) instead for complete control over your Tabs, with mod settings and compatibility with every mod. If you use [Dubs Mint Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=1446523594) you won't even care about the amount of tabs you have due to the changes brought bu it's UI, but you can also use both together.
 - Dropdown Designator changes condensing similar mods. 
 - Custom Architec Icons.
@@ -12,7 +12,7 @@ My version doesn't have the following features:
 - Props usable as storage from the mod [Vanilla Furniture Expanded - Props and Decor](https://steamcommunity.com/sharedfiles/filedetails/?id=2102143149) with [LWM's Deep Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=1617282896). Use [Functional Vanilla Expanded Props (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2574097280) instead.
 - Changes to energy consumption of vanilla lamps and sun lamps. [[O21] Tweaks Galore](https://steamcommunity.com/sharedfiles/filedetails/?id=2695164414) has mod settings to modify the energy consumption of both and [Turn It On and Off - RePowered](https://steamcommunity.com/sharedfiles/filedetails/?id=2228219259) has a better way of managing energy consumption.
 
-Docworld Lite keeps the following features:
+Docworld Lite **HAS** the following features:
 - New biome foraged food types in caravans.
 - Beds require cloth (nullified by specialized bed mods).
 - More buildings can be minified, hand selected choices from Vanilla and Mods.
