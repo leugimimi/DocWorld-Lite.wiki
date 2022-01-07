@@ -4,7 +4,7 @@ Welcome to the DocWorld-Lite wiki! DocWorld-Lite is the a fork of the original [
 
 For the original features breakdown go to [Original Docworl Wiki](https://github.com/DrZhivago1/DocWorld/wiki). I decided to keep this mod focused on the patching side. Tab-sorting and dropdown designator changes specifically can cause incompatibility false bug reports. I like the original furniture, but as I said, I want to keep the mod focused. 
 My version **DOESN'T HAVE** the following features:
-- Tab Sorting. Use [Tab-sorting](https://steamcommunity.com/sharedfiles/filedetails/?id=2138635288) instead for complete control over your Tabs, with mod settings and compatibility with every mod. Or use [Dubs Mint Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=1446523594) and you won't even care about the amount of tabs you have due to the changes brought bu it's UI.
+- Tab Sorting. Use [Tab-sorting](https://steamcommunity.com/sharedfiles/filedetails/?id=2138635288) instead for complete control over your Tabs, with mod settings and compatibility with every mod. Or use [Dubs Mint Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=1446523594) and you won't even care about the amount of tabs you have due to the changes brought by it's UI. Or use both together.
 - Dropdown Designator changes condensing similar mods. 
 - Custom Architec Icons.
 - New mod textures.
